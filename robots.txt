@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://arisenleo10monish-ux.github.io/deva-art-portfolio/sitemap.xml

@@ -16,6 +16,7 @@ Open `http://localhost:4173/`.
 - `downloaded_photos_all/` - optimized portfolio and workshop images
 - `llms.txt` - concise AI-readable business information
 - `robots.txt` - crawler rules
+- `sitemap.xml` - search-engine sitemap
 
 ## Languages
 
